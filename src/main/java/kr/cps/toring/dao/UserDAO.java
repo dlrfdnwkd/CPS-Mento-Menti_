@@ -30,7 +30,7 @@ public class UserDAO {
 		DataSource.setDriverClassName("com.mysql.jdbc.Driver");
 		DataSource.setUsername("hyb");
 		DataSource.setUrl("jdbc:mysql://localhost:3306/hyb?serverTimezone=UTC");
-		DataSource.setPassword("hyb01");
+		DataSource.setPassword(System.getenv("DB_PASSWORD"));
 		this.jdbcTemplate = new JdbcTemplate(DataSource);
 	}
 
