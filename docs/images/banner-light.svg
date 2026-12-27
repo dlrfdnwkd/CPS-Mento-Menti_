@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 180" role="img" aria-label="토링 ToRing. 멘토와 멘티를 잇는 서비스. Java · Spring · MySQL · jQuery" font-family="Pretendard,'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#eef4ff"/><stop offset="1" stop-color="#dfeafe"/></linearGradient></defs>
+<rect width="860" height="180" rx="16" fill="url(#g)"/>
+<rect x="40" y="40" width="38" height="5" rx="2.5" fill="#0f9f7a"/>
+<text x="39" y="84" font-size="33" font-weight="800" text-anchor="start" fill="#12233f">토링 ToRing</text>
+<text x="40" y="116" font-size="18" font-weight="600" text-anchor="start" fill="#12233f">멘토와 멘티를 잇는 서비스</text>
+<text x="40" y="144" font-size="15" font-weight="400" text-anchor="start" fill="#4a5d7e">Java · Spring · MySQL · jQuery</text>
+<line x1="630" y1="90" x2="750" y2="90" stroke="#0f9f7a" stroke-width="3" stroke-linecap="round" stroke-dasharray="6 6"/><circle cx="610" cy="64" r="16" fill="#5b86d6"/><path d="M584 112q0-24 26-24t26 24" fill="none" stroke="#5b86d6" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><text x="610" y="146" font-size="15" font-weight="700" text-anchor="middle" fill="#12233f">멘토</text><circle cx="770" cy="64" r="16" fill="#d97757"/><path d="M744 112q0-24 26-24t26 24" fill="none" stroke="#d97757" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><text x="770" y="146" font-size="15" font-weight="700" text-anchor="middle" fill="#12233f">멘티</text><circle cx="690" cy="90" r="17" fill="#0f9f7a"/><path d="M682 90l6 6l11-12" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
