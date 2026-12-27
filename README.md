@@ -30,7 +30,7 @@
 
 ## 실행하려면
 - Java, Maven, 서블릿 컨테이너, MySQL이 필요합니다.
-- `webapp/WEB-INF/config/jdbc.properties`의 접속 정보를 자신의 환경에 맞게 바꿉니다. 테이블을 만드는 SQL은 저장소에 없습니다.
+- `webapp/WEB-INF/config/jdbc.properties`의 접속 정보를 자신의 환경에 맞게 바꿉니다. `UserDAO.java`는 접속 정보를 따로 가지고 있고, 비밀번호는 환경 변수 `DB_PASSWORD`에서 읽습니다. 테이블을 만드는 SQL은 저장소에 없습니다.
 - 실시간 영상은 당시의 내부망 카메라 주소로 되어 있어 그대로는 나오지 않습니다.
 
 ## 더 읽기
